@@ -2,7 +2,38 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ── Font variables ── */
+:root {
+  --font-display: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+  --font-body:    "Inter", "Segoe UI", sans-serif;
+}
+
 @layer base {
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: "Inter", "Segoe UI", sans-serif; }
+
+  /* Default everything to Inter 400 */
+  body {
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Headings → Plus Jakarta Sans 700 */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+    font-weight: 700;
+  }
+
+  /* Buttons → Plus Jakarta Sans 600 (base rule; components override via class) */
+  button {
+    font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+    font-weight: 600;
+  }
+
+  /* Inputs / textareas → Inter 400 */
+  input, textarea, select {
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-weight: 400;
+  }
 }
